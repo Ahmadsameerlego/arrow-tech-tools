@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: 260 80% 60%; /* Indigo/Purple */
+  --primary-foreground: 0 0% 100%;
+  
+  --accent: 180 100% 50%; /* Cyan/Turquoise */
+  --accent-foreground: 222 47% 11%;
+  
+  --background: 260 50% 5%;
+  --foreground: 0 0% 100%;
+  
+  --card: 260 50% 8%;
+  --card-foreground: 0 0% 100%;
+  
+  --border: 260 50% 15%;
+  
+  --radius: 1rem;
+}
+
+[dir="rtl"] {
+  font-family: 'Cairo', sans-serif;
+}
+
+[dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] h4 {
+  font-family: 'Alexandria', sans-serif;
+  letter-spacing: -0.02em;
+}
+
+[dir="ltr"] {
+  font-family: 'Alexandria', sans-serif;
+}
+
+body {
+  @apply bg-[#05010d] text-white selection:bg-cyan-500/30;
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(260, 80%, 20%, 0.15) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(180, 100%, 20%, 0.1) 0px, transparent 50%);
+  min-height: 100vh;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-xl border border-white/10 rounded-2xl;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 via-cyan-400 to-indigo-400;
+  background-size: 200% auto;
+  animation: shine 8s linear infinite;
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: all 0.4s;
+}
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+  filter: blur(1rem);
+  transform: translateY(20px);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 rounded-full hover:bg-white/20 transition-colors;
+}

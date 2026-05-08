@@ -1,0 +1,263 @@
+{
+  "common": {
+    "brand_name": "Arrow Tech",
+    "home": "Home",
+    "tools": "Business Intel Tools",
+    "about": "About Us",
+    "contact": "Free Consultation",
+    "start_now": "Get Started",
+    "next": "Next Step",
+    "previous": "Back",
+    "calculate": "Run Audit Now",
+    "download_report": "Download Executive Report",
+    "send_whatsapp": "Send Report to WhatsApp",
+    "talk_to_us": "Talk to us",
+    "support_wa": "Support on WhatsApp",
+    "rights_reserved": "All rights reserved.",
+    "lead_form": {
+      "title": "Your Audit results are ready",
+      "subtitle": "Complete your profile to view your operational gap analysis and custom recommendations.",
+      "name": "Full Name",
+      "email": "Work Email",
+      "phone": "WhatsApp Number",
+      "company": "Company / Brand Name",
+      "submit": "View Final Report",
+      "processing": "Processing...",
+      "privacy_notice": "Your data is safe with us. We only use it to send your report and offer personalized insights."
+    }
+  },
+  "home": {
+    "hero": {
+      "badge": "Middle East's #1 Operational Audit Platform",
+      "title_1": "Lead-Generating",
+      "title_2": "Business Intelligence",
+      "title_main": "Stop the Bleeding. Discover the Gaps in Your Operations.",
+      "subtitle": "Arrow Tech isn't just about calculators. We provide deep-dive operational audits that expose the hidden problems preventing your e-commerce brand from scaling profitably.",
+      "explore": "Explore Tools"
+    },
+    "grid": {
+      "title": "Our Premium Tools",
+      "subtitle": "Choose a tool to start your business diagnosis.",
+      "view_all": "View All 10 Tools"
+    },
+    "cta": {
+      "title": "Ready to discover the hidden chaos in your operations?",
+      "subtitle": "Join 500+ growing brands in Egypt and the GCC using our intelligence to protect their margins.",
+      "button": "Run Your First Audit"
+    }
+  },
+  "tools": {
+    "returns": {
+      "title": "Returns Loss Lab",
+      "subtitle": "Your store is silently losing money every month because of operational leakage. Discover the 'holes' draining your net profit.",
+      "cta": "Start Operational Audit",
+      "steps": {
+        "volume": "Trading Volume",
+        "rates": "Delivery Efficiency",
+        "costs": "Waste Costs",
+        "insights": "Operational Diagnosis"
+      },
+      "labels": {
+        "monthly_orders": "Total Monthly Orders",
+        "aov": "Average Order Value (AOV)",
+        "revenue_est": "Estimated Monthly Revenue",
+        "return_rate": "Return Rate (%)",
+        "ndr": "Failed Delivery Rate / NDR (%)",
+        "cod_percentage": "COD Percentage (%)",
+        "confirmation_rate": "Confirmation Rate (%)",
+        "shipping_cost": "Outbound Shipping Cost",
+        "return_shipping_cost": "Reverse Shipping Cost",
+        "packaging_cost": "Packaging & Operational Waste"
+      },
+      "reports": {
+        "financial_analysis": "Financial Impact Analysis",
+        "leakage_index": "Profit Leakage Index",
+        "leakage_desc": "A significant portion of your revenue is leaking monthly due to returns and delivery failures.",
+        "monthly_waste": "Monthly Profit Leakage",
+        "yearly_waste": "Expected Annual Waste",
+        "risk_score": "Operational Risk Score",
+        "pressure_score": "Profitability Pressure",
+        "scaling_difficulty": "Scaling Difficulty",
+        "status_critical": "Critical Bleed - Collapse Risk",
+        "status_warning": "Operational Risk - Action Required",
+        "status_medium": "Needs Monitoring & Optimization",
+        "status_stable": "Stable Operational State",
+        "action_plan": "Proposed Waste Mitigation Plan"
+      },
+      "insights": {
+        "wasted_effort": "Wasted Team Effort",
+        "customer_loss": "Potential Customer Loss",
+        "scaling_barrier": "Primary Scaling Barrier",
+        "market_comparison": "Market Comparison: Healthy return rates for your industry range between 12% and 18%."
+      }
+    },
+    "crm": {
+      "title": "CRM Readiness Test",
+      "subtitle": "Expose the operational chaos in your business. Are you ready for a CRM or are you still scaling manual labor?",
+      "cta": "Discover the Chaos Level",
+      "questions": {
+        "support": "How do you handle customer inquiries and issues?",
+        "followup": "How do you follow up with leads to convert them into orders?",
+        "team": "How does the team coordinate on order-related issues?",
+        "data": "Do you have a unified database for all customers and purchase history?"
+      },
+      "diagnostics": {
+        "title": "Operational Maturity Level",
+        "chaos_detected": "Operational Chaos Detected",
+        "ready_to_scale": "High Scaling Readiness",
+        "expert_analysis": "Expert Technical Analysis",
+        "current_diagnosis": "Current Diagnosis",
+        "growth_barrier": "Primary Growth Barrier"
+      }
+    },
+    "profit": {
+      "title": "Real Profit Calculator",
+      "subtitle": "Ignore vanity revenue metrics. Let's calculate the real net profit that stays in your pocket after all hidden costs and fees.",
+      "cta": "See Real Profits",
+      "labels": {
+        "revenue": "Total Revenue",
+        "ad_spend": "Ad Spend",
+        "shipping": "Shipping Costs (Successful Orders)",
+        "salaries": "Salaries & Bonuses",
+        "returns_loss": "Returns & Failed Shipping Loss",
+        "other": "Rent, Tools, & Other Expenses"
+      },
+      "reports": {
+        "net_profit": "Real Net Profit",
+        "margin": "Net Margin (%)",
+        "total_expenses": "Total Expenses",
+        "distribution": "Expense Distribution (Based on Your Data)",
+        "recommendations": "Margin Improvement Recommendations"
+      }
+    },
+    "chaos": {
+      "title": "WhatsApp Chaos Score",
+      "subtitle": "If your business runs entirely on WhatsApp, you're likely losing sales without realizing it. Discover your chaos score.",
+      "cta": "See Why You Aren't Scaling",
+      "labels": {
+        "daily_messages": "Daily Message Volume",
+        "team_size": "Customer Support Team Size",
+        "lost_chats": "Lost/Forgotten Chat Rate (%)",
+        "response_time": "Average Response Time (Minutes)",
+        "manual_followup": "All follow-ups are done 100% manually without any automated messages"
+      },
+      "reports": {
+        "title": "Operational Chaos Level",
+        "danger_zone": "Your current state is in a high-risk zone. Your business is bleeding sales every hour due to chaos.",
+        "medium_chaos": "Moderate chaos. High potential for automation and performance improvement.",
+        "lost_sales": "Lost Sales (Estimated)",
+        "burnout_risk": "Employee Burnout Risk",
+        "automation_gap": "Automation Gap",
+        "action_plan": "Chaos Recovery Plan"
+      }
+    },
+    "ltv": {
+      "title": "Customer LTV Compass",
+      "subtitle": "Not all customers are equal. Know how much a single customer earns you over their lifetime and set your ad budgets intelligently.",
+      "cta": "Start Your Analysis",
+      "labels": {
+        "aov": "Average Order Value (AOV)",
+        "frequency": "Purchase Frequency (Annual)",
+        "period": "Retention Period (Years)",
+        "cac": "Current Acquisition Cost (CAC)"
+      },
+      "reports": {
+        "ltv_title": "Customer Lifetime Value (LTV)",
+        "ratio_title": "LTV to CAC Ratio",
+        "ltv_desc": "Total expected revenue from a single customer over their entire journey.",
+        "ratio_desc": "An indicator of marketing efficiency and business scalability.",
+        "analysis": "Profitability & Growth Analysis"
+      }
+    },
+    "dashboard": {
+      "title": "Smart Store Dashboard",
+      "subtitle": "Upload your sales CSV and instantly get an analytical dashboard revealing your growth strengths and gaps.",
+      "cta": "Upload Your Data Now",
+      "labels": {
+        "upload_title": "Drag & Drop CSV File",
+        "upload_desc": "Supports: Salla, Zid, Shopify, or Custom formats.",
+        "select_file": "Choose Data File",
+        "use_demo": "Or use demo data",
+        "processing": "Analyzing data and generating insights..."
+      },
+      "kpis": {
+        "revenue": "Total Revenue",
+        "orders": "Order Count",
+        "aov": "Avg Order Value",
+        "returns": "Return Rate"
+      },
+      "reports": {
+        "weekly_sales": "Weekly Sales Performance",
+        "top_categories": "Top Product Categories",
+        "expert_analysis": "Expert Growth Analysis"
+      }
+    },
+    "bottleneck": {
+      "title": "Growth Bottleneck Detector",
+      "subtitle": "Identify the single constraint preventing your store from reaching the next level of sales.",
+      "cta": "Detect Growth Bottlenecks Now",
+      "question": "What are your biggest current challenges?",
+      "reports": {
+        "title": "Scaling Constraint Analysis",
+        "subtitle": "We discovered {count} primary constraints currently capping your growth.",
+        "impact_desc": "This constraint is estimated to be draining {percent}% of your potential margins.",
+        "action_plan": "Constraint Removal Plan"
+      }
+    },
+    "hiring": {
+      "title": "Payroll Efficiency & Waste Lab",
+      "subtitle": "Discover how much money is wasted monthly on manual tasks that could be fully automated, and free your team for growth.",
+      "cta": "Calculate Financial Waste Now",
+      "labels": {
+        "employees": "Operations & Support Employee Count",
+        "salary": "Average Monthly Salary (EGP)",
+        "wasted_hours": "Average Hours Wasted on Manual Tasks (Per Employee / Daily)",
+        "wasted_hours_desc": "Time spent on data entry, shipping follow-up, or repetitive inquiries."
+      },
+      "reports": {
+        "title": "Monthly Wasted Capital",
+        "desc": "You pay this amount monthly for 'manual work' that could be entirely automated. Reinvesting this into marketing could significantly boost your sales.",
+        "action_plan": "Team Liberation Recommendations"
+      }
+    },
+    "simulator": {
+      "title": "Operations Stress Simulator",
+      "subtitle": "Test your team's and operations' resilience against order pressure. Will the system collapse if you spend an extra $1000 on ads?",
+      "cta": "Start Scaling Simulation Now",
+      "labels": {
+        "daily_orders": "Current Daily Order Volume",
+        "team_size": "Operations Team Size",
+        "manual_work": "Manual Work Percentage in Follow-up & Prep (%)",
+        "manual_work_desc": "The higher the percentage, the faster the collapse as orders increase."
+      },
+      "reports": {
+        "risk_title": "Scaling Risk Index",
+        "capacity": "Maximum Operational Capacity",
+        "capacity_desc": "Maximum number of orders the team can handle with acceptable quality.",
+        "overload": "Out-of-Control Orders",
+        "overload_desc": "Orders that will be delayed or have issues due to pressure.",
+        "action_plan": "Foundation Strengthening Recommendations"
+      }
+    },
+    "fakegrowth": {
+      "title": "Fake Growth Detector",
+      "subtitle": "Are your sales really growing, or are you drowning in 'operational debt' that will kill your business with the first spike?",
+      "cta": "Discover Your Growth Quality Now",
+      "labels": {
+        "revenue_growth": "Revenue Growth Rate (Last 3 Months)",
+        "profit_growth": "Net Profit Growth Rate (Last 3 Months)",
+        "return_increase": "Return Rate Increase (%)",
+        "cac_increase": "Customer Acquisition Cost (CAC) Increase (%)"
+      },
+      "reports": {
+        "debt_title": "Operational Debt Index",
+        "final_diagnosis": "Final Diagnosis",
+        "status_danger": "Fake Growth / Risk of Collapse",
+        "status_healthy": "Healthy Growth Foundation",
+        "desc_danger": "Your growth currently depends on 'buying' sales at unsustainable costs, with clear operational gaps. Scaling in this state means sinking deeper into losses.",
+        "desc_healthy": "Your business is moving in a healthy direction. Profit is trending with sales. You're ready to implement automation systems to double team efficiency.",
+        "action_plan": "Growth Protection Recommendations"
+      }
+    }
+  }
+}
